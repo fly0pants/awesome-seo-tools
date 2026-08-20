@@ -80,6 +80,8 @@ From keyword research to link analysis, these tools are the Swiss army knives of
 
 - [Bishopi.io](https://www.bishopi.io/) - Get Enterprise-Grade SEO and Domain Intelligence.
 
+- [AdMapix](https://www.admapix.com/) - Ad intelligence platform for researching competitor ad creatives and market data.
+
 ## Keyword Research
 
 Uncover high-potential keywords to target and captivate your audience.
